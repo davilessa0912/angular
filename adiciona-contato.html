@@ -1,0 +1,20 @@
+<form [formGroup]="formContato">
+    <div>
+        <label far="nome">Nome</label>
+        <input id="nome"
+               type="text"
+               formControlName="nome">
+    </div>
+    <div>
+        <label far="email">Email</label>
+        <input id="email"
+               type="email"
+               formControlName="nome">
+    </div>
+    <div>
+        <input type = "button"
+        value="Adicionar"
+        (click)="adicionar()"
+        [disabled]="formContato.invalid">
+    </div>
+</form>
